@@ -1,0 +1,77 @@
+/* styling page */
+body {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    height: 50vh;
+}
+
+/* the main calculator and the styling */
+main {
+    background-color: rgba(206, 206, 206, 0.914);
+    text-align: center;
+    border-radius: 15px;
+    width: 350px;
+    height: 350px;
+    padding: 2rem;
+}
+
+label {
+    font-weight: 600;
+    display: block;
+    margin-bottom: 0.5rem;
+    color: rgb(0, 0, 0);
+}
+
+.container {
+    flex-direction: column;
+    display: flex;
+    gap: 1.5rem
+} 
+
+/* getting the input*/
+.G-input {
+    text-align: left;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 3px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+input:focus {
+    outline: none;
+    border-color: rgb(1, 169, 210);
+}
+
+/* the button stying and as well hover*/
+
+button {
+    background-color: aquamarine;
+    color: black;
+    border-radius: 10px;
+    cursor: pointer;
+    padding: 6px;
+}
+
+button:hover {
+    background-color: rgb(3, 191, 128);
+}
+
+/* show results*/
+.result {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid white;
+}
+
+#total {
+    font-size: 2rem;
+    font-weight: bold;
+    color: rgb(51, 239, 51);
+    margin: 0;
+}

@@ -1,0 +1,20 @@
+#A {
+    border-color: blueviolet;
+    box-shadow: 12px 12px 20px red;
+}
+
+#B {
+    border-color: lime;
+    box-shadow: inset 15px 15px 25px black;
+}
+
+#C {
+    border-color: orange;
+    border-radius: 40px;
+    box-shadow: 0 0 0 10px blue, 0 0 0 20px red, 0 0 0 30px green;
+}
+
+#D {
+    border-color: rgb(124, 6, 6);
+    text-shadow: 4px 4px 4px black;
+}
