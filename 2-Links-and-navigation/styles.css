@@ -1,0 +1,127 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #2a0303;
+    color: #d4a843;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #1a0202;
+    border-bottom: 1px solid #5a3a10;
+    z-index: 100;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+}
+
+ul li a {
+    display: block;
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    color: #a07828;
+    text-decoration: none;
+    padding: 1rem 1.4rem;
+    text-transform: uppercase;
+    transition: color 0.2s;
+}
+
+ul li a:hover {
+    color: #d4a843;
+}
+
+
+section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 6rem 2rem 4rem;
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+h1 {
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    color: #d4a843;
+    margin-bottom: 1.2rem;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+    color: #d4a843;
+    margin-bottom: 1.2rem;
+    letter-spacing: 0.06em;
+}
+
+
+p {
+    color: #b89050;
+    margin-bottom: 1rem;
+    max-width: 560px;
+}
+
+em {
+    color: #d4a843;
+}
+
+
+ol {
+    text-align: left;
+    color: #b89050;
+    padding-left: 1.5rem;
+    margin-top: 0.5rem;
+}
+
+ol li {
+    padding: 0.25rem 0;
+    border-bottom: 1px solid #3a1a05;
+}
+
+ol li:last-child {
+    border-bottom: none;
+}
+
+
+.btn {
+    display: inline-block;
+    font-size: 0.82rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #d4a843;
+    border: 1px solid #5a3a10;
+    padding: 0.75rem 2rem;
+    text-decoration: none;
+    margin-top: 1.5rem;
+    transition: background 0.25s, color 0.25s;
+}
+
+.btn:hover {
+    background-color: #d4a843;
+    color: #1a0202;
+}
+
+
+section + section {
+    border-top: 1px solid #3a1a05;
+}
